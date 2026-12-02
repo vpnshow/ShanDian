@@ -9,7 +9,7 @@
 > [!NOTE]
 > **30 秒看懂闪电鼠(ShanDian)**
 >
-> [访问官网](https://eoht.net/serve/airport/shandian) · [查看套餐与优惠码](#shandian-vpn-plans) · [查看测速图](#shandian-speed-test) · [查看解锁图](#shandian-unlock-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+> <a href="https://eoht.net/serve/airport/shandian" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐与优惠码](#shandian-vpn-plans) · [查看测速图](#shandian-speed-test) · [查看解锁图](#shandian-unlock-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **入门方案**：小包 ¥96/年、60GB/月，仅年付；常规轻快版 ¥22/月、120GB/月。
 > - **线路与订阅**：小包 IPLC、常规套餐 IEPL，均标注 1 倍率、不限设备、不限速；提供自研客户端。
